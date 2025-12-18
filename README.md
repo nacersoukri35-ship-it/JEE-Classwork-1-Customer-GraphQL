@@ -1,0 +1,55 @@
+﻿# Classwork 1: Customer Service with GraphQL
+
+## Activity: Micro-service Fundamentals & GraphQL
+
+This project demonstrates a Spring Boot microservice with REST API and GraphQL support.
+
+## Features
+- REST API with CRUD operations
+- GraphQL queries and mutations
+- Spring Data JPA with H2 Database
+- Lombok for boilerplate reduction
+- SpringDoc OpenAPI for documentation
+
+## Project Structure
+```
+customer-service/
+â”œâ”€â”€ src/main/java/net/soukri/customerservice/
+â”‚   â”œâ”€â”€ entities/Customer.java
+â”‚   â”œâ”€â”€ repository/CustomerRepository.java
+â”‚   â”œâ”€â”€ service/CustomerService.java
+â”‚   â””â”€â”€ web/CustomerRestController.java
+â””â”€â”€ src/main/resources/
+    â”œâ”€â”€ application.properties
+    â””â”€â”€ graphql/schema.graphqls
+```
+
+## How to Run
+```bash
+cd customer-service
+mvn spring-boot:run
+```
+
+## Endpoints
+- REST API: `http://localhost:8081/api/customers`
+- H2 Console: `http://localhost:8081/h2-console`
+- GraphQL Playground: `http://localhost:8081/graphiql`
+
+## Author
+Youssef soukri - EMSI 2025
+
+---
+
+## Project Demo
+
+### Customer API Endpoint
+![Customer API Response](screenshots/customer-api-list.png)
+
+### Global Exception Handling
+![API Error Response](screenshots/api-error-response.png)
+
+### Database Console (H2)
+![H2 Console](screenshots/h2-database-console.png)
+
+
+
